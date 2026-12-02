@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2026.10"
+  version: "2026.11"
 
 recipe:
   name: cctbx-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/cctbx/cctbx_project/releases/download/v${{ version }}/cctbx-${{ version }}.tar.gz
-  sha256: 0f157a793f5a156308e2ab306aa81a840a8f5c4461ebd676dec3e3bfb22e77e2
+  sha256: 4b8834e59c11fb9fc296bffe988e757c4b0b2ff632f87c1c8c0cab3ba0a9f6c2
   patches:
     - cbf.patch
     - dxtbx.patch
@@ -17,10 +17,9 @@ source:
     - if: build_platform != target_platform
       then: libtbx_osx-arm64.patch
     - libtbx_SConscript.patch
-    - tst_guided_coding.patch
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
@@ -50,8 +49,6 @@ outputs:
         - numpy
         - pip
         - python
-        - if: osx
-          then: python.app
         - scipy
         - scons
         - setuptools
@@ -71,8 +68,6 @@ outputs:
         - pillow
         - psutil
         - python
-        - if: osx
-          then: python.app
         - pyyaml
         - reportlab
         - requests
