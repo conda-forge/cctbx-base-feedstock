@@ -49,8 +49,6 @@ outputs:
         - numpy
         - pip
         - python
-        - if: osx
-          then: python.app
         - scipy
         - scons
         - setuptools
@@ -70,8 +68,6 @@ outputs:
         - pillow
         - psutil
         - python
-        - if: osx
-          then: python.app
         - pyyaml
         - reportlab
         - requests
