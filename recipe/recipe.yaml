@@ -17,7 +17,6 @@ source:
     - if: build_platform != target_platform
       then: libtbx_osx-arm64.patch
     - libtbx_SConscript.patch
-    - tst_guided_coding.patch
 
 build:
   number: 0
